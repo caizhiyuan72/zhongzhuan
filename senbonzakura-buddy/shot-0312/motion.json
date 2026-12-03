@@ -1,0 +1,17 @@
+{
+  "shot": "03:12 close-up",
+  "target_reference_seconds": 192,
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "frames": 60,
+  "audio": false,
+  "coordinate_space": "top-left pixels; origin and anchors below are design-space",
+  "timing": {"normalized_time": "frameIndex / 59", "ease": "smoothstep: t*t*(3-2*t)"},
+  "layers_back_to_front": [
+    {"file":"assets/background.webp","alpha":false,"anchor":"bottom-center","scale_from":1.015,"scale_to":1.022,"offset_x_from":0,"offset_x_to":-2},
+    {"file":"assets/foreground.webp","alpha":true,"anchor":"bottom-left","scale_from":0.950,"scale_to":0.974,"offset_x_from":0,"offset_x_to":-3}
+  ],
+  "static_fallback":"poster.webp",
+  "timing_note":"reference time only; match the existing shot and preserve its in/out and audio in the project"
+}
